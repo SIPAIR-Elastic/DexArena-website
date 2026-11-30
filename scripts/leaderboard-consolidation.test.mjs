@@ -76,7 +76,7 @@ test('Evaluation and evidence survive inside the Leaderboard with a single page 
   const code = html.match(/<section\b[^>]*\bid="evaluation-record"[^>]*>[\s\S]*?<pre\b[^>]*>\s*<code>([\s\S]*?)<\/code>/)?.[1];
   assert.equal(decode(code || ''), evaluationRecordExample, 'The suggested episode record is copied exactly rather than abbreviated during migration');
   assert.deepEqual(JSON.parse(evaluationRecordExample), {
-    env_id: 'SharpaAngledClickMouse-v1', seed: 10001, scene_background: 'robocasa_l3_s2',
+    env_id: 'OfficeDeskClickMouse-Sharpa-v1', seed: 10001, scene_background: 'robocasa_l3_s2',
     checkpoint_hash: '<record actual hash>', adapter_revision: '<record actual revision>',
     success: false, control_steps: 500, stage_trace: [], video_path: '<episode video>', log_path: '<episode log>'
   }, 'Every field of the prior evidence example is retained');

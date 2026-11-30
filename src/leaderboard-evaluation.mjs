@@ -53,7 +53,7 @@ const previews = [
 ];
 
 export const evaluationRecordExample = `{
-  "env_id": "SharpaAngledClickMouse-v1",
+  "env_id": "OfficeDeskClickMouse-Sharpa-v1",
   "seed": 10001,
   "scene_background": "robocasa_l3_s2",
   "checkpoint_hash": "<record actual hash>",
