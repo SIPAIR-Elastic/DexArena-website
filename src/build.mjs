@@ -28,112 +28,112 @@ const taskPreviewFiles = new Map(taskPreviewVideos.map(record=>[record.task,reco
 const tasks = [
   {
     slug:"meal-preparation", title:"Meal Preparation", eyebrow:"Household · 3 stages", cover:0,
-    longEnv:"DualSharpaMealPreparation-v1", horizon:1900, observation:213, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"MealPreparationLong-Sharpa-v1", horizon:1900, observation:213, action:58, embodiment:"Bimanual Sharpa",
     summary:"Open a lunch box, place bread on a plate, then use a spoon to scoop and transfer a tomato.",
     skills:["Open / close","Grasp / place","Scoop / transfer"],
     stages:[
-      ["Open box lid","AngledMobileBaseSharpaOpenCloseBox-v1","Left","29","300","Open the lid to at least 90° with verified left-hand interaction and hold for 20 control steps."],
-      ["Place bread","AngledMobileBaseSharpaPickAndPlaceBread-v1","Right","29","400","Set the bread within 0.129 m horizontally and 0–0.07 m above the plate; hold for 20 steps."],
-      ["Scoop tomato","AngledMobileBaseSharpaScoopTomato-v1","Right","29","1200","Use the spoon to scoop and transport the tomato, then settle it on the plate for 20 steps."]
+      ["Open box lid","MealPreparationOpenLunchBox-Sharpa-v1","Left","29","300","Open the lid to at least 90° with verified left-hand interaction and hold for 20 control steps."],
+      ["Place bread","MealPreparationPlaceBread-Sharpa-v1","Right","29","400","Set the bread within 0.129 m horizontally and 0–0.07 m above the plate; hold for 20 steps."],
+      ["Scoop tomato","MealPreparationScoopTomato-Sharpa-v1","Right","29","1200","Use the spoon to scoop and transport the tomato, then settle it on the plate for 20 steps."]
     ]
   },
   {
     slug:"cabinet-pour", title:"Cabinet & Pouring", eyebrow:"Household · 4 stages", cover:3,
-    longEnv:"CabinetPour-v1", horizon:3400, observation:178, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"CabinetPouringLong-Sharpa-v1", horizon:3400, observation:178, action:58, embodiment:"Bimanual Sharpa",
     summary:"Open a cabinet, retrieve and place a bottle, unscrew and place its cap, then pour the contents into a bowl.",
     skills:["Open / close","Grasp / place","Twist / screw","Pour"],
     stages:[
-      ["Open cabinet","CabinetPourDoorOpen-v1","Left","29","600","Open the cabinet door to at least 80° and hold for five control steps."],
-      ["Place bottle","CabinetPourBottlePickPlace-v1","Right","29","900","Remove the bottle, place it upright inside the target region, release it, and hold stable for five steps."],
-      ["Remove cap","CabinetPourCapRemovePlace-v1","Right","29","1400","Rotate the cap by at least 180°, detach it, and place it flat and released on the table."],
-      ["Pour contents","CabinetPourPour-v1","Right","29","700","Place at least 12 of 16 particles in the bowl, spill at most two, and hold for ten steps."]
+      ["Open cabinet","CabinetPouringOpenCabinet-Sharpa-v1","Left","29","600","Open the cabinet door to at least 80° and hold for five control steps."],
+      ["Place bottle","CabinetPouringPickBottle-Sharpa-v1","Right","29","900","Remove the bottle, place it upright inside the target region, release it, and hold stable for five steps."],
+      ["Remove cap","CabinetPouringUnscrewCap-Sharpa-v1","Right","29","1400","Rotate the cap by at least 180°, detach it, and place it flat and released on the table."],
+      ["Pour contents","CabinetPouringPourBeads-Sharpa-v1","Right","29","700","Place at least 12 of 16 particles in the bowl, spill at most two, and hold for ten steps."]
     ]
   },
   {
     slug:"drawer-plug", title:"Drawer & Plug", eyebrow:"Household · 3 stages", cover:7,
-    longEnv:"DrawerPlug-v1", horizon:3400, observation:171, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"DrawerPlugLong-Sharpa-v1", horizon:3400, observation:171, action:58, embodiment:"Bimanual Sharpa",
     summary:"Open the middle drawer, retrieve a charger, place it on the table, and align both prongs into a socket.",
     skills:["Open / close","Grasp / place","Precision insertion"],
     stages:[
-      ["Open drawer","DrawerPlugOpen-v1","Left","29","600","Move the middle drawer by more than 0.18 m and maintain the condition for five steps."],
-      ["Place charger","DrawerPlugPickPlace-v1","Right","29","900","Remove the charger from the drawer and place it stably near the designated table region."],
-      ["Insert plug","DrawerPlugInsert-v1","Right","29","900","Insert both prongs 18–31 mm with under 9 mm lateral offset and aligned plug orientation."]
+      ["Open drawer","DrawerPlugOpenDrawer-Sharpa-v1","Left","29","600","Move the middle drawer by more than 0.18 m and maintain the condition for five steps."],
+      ["Place charger","DrawerPlugPickCharger-Sharpa-v1","Right","29","900","Remove the charger from the drawer and place it stably near the designated table region."],
+      ["Insert plug","DrawerPlugInsertPlug-Sharpa-v1","Right","29","900","Insert both prongs 18–31 mm with under 9 mm lateral offset and aligned plug orientation."]
     ]
   },
   {
     slug:"nut-bolt", title:"Nut & Bolt", eyebrow:"Industrial · 3 stages", cover:10,
-    longEnv:"Screwing-v1", horizon:2400, observation:162, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"NutBoltLong-Sharpa-v1", horizon:2400, observation:162, action:58, embodiment:"Bimanual Sharpa",
     summary:"Stand a bolt upright, seat a nut on its axis, then rotate the nut counterclockwise through a full half turn.",
     skills:["Grasp / place","Precision assembly","Twist / screw"],
     stages:[
-      ["Place bolt","ScrewingBoltPickPlace-v1","Left","29","700","Stand the bolt upright within the target region, release it, and hold stable for three steps."],
-      ["Seat nut","ScrewingNutPickPlace-v1","Right","29","800","Align the nut within 5 mm of the bolt axis and seat it within the height and tilt tolerances."],
-      ["Turn nut","ScrewingTurn-v1","Right","29","900","Accumulate at least 180° of net counterclockwise rotation while the nut remains seated."]
+      ["Place bolt","NutBoltPickBolt-Sharpa-v1","Left","29","700","Stand the bolt upright within the target region, release it, and hold stable for three steps."],
+      ["Seat nut","NutBoltSeatNut-Sharpa-v1","Right","29","800","Align the nut within 5 mm of the bolt axis and seat it within the height and tilt tolerances."],
+      ["Turn nut","NutBoltTurnNut-Sharpa-v1","Right","29","900","Accumulate at least 180° of net counterclockwise rotation while the nut remains seated."]
     ]
   },
   {
     slug:"office-desk", title:"Office Desk", eyebrow:"Office · 3 stages", cover:13,
-    longEnv:"DualSharpaOfficeDeskSequence-v1", horizon:1400, observation:382, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"OfficeDeskLong-Sharpa-v1", horizon:1400, observation:382, action:58, embodiment:"Bimanual Sharpa",
     summary:"Open a laptop, type the target word followed by Enter, and complete the sequence with a left mouse click.",
     skills:["Open / close","Sequential pressing","Precision click"],
     stages:[
-      ["Open laptop","SharpaAngledOpenLaptop-v1","Right","29","600","Open the lid beyond 90°, then maintain at least 85° for four control steps."],
-      ["Type target word","SharpaAngledTypeKeyboardAllKeys-v1","Left","29","700","Press and release P, A, I, R and Enter in order using complete key cycles."],
-      ["Click mouse","SharpaAngledClickMouse-v1","Right","29","500","Depress the left button at least 60% while keeping the right button below 35% for three steps."]
+      ["Open laptop","OfficeDeskOpenLaptop-Sharpa-v1","Right","29","600","Open the lid beyond 90°, then maintain at least 85° for four control steps."],
+      ["Type target word","OfficeDeskTypeKeys-Sharpa-v1","Left","29","700","Press and release P, A, I, R and Enter in order using complete key cycles."],
+      ["Click mouse","OfficeDeskClickMouse-Sharpa-v1","Right","29","500","Depress the left button at least 60% while keeping the right button below 35% for three steps."]
     ]
   },
   {
     slug:"furniture-assembly", title:"Furniture Assembly", eyebrow:"Industrial · 3 stages", cover:16,
-    longEnv:"DualSharpaFurnitureAssemblyLong-v1", horizon:2400, observation:177, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"FurnitureAssemblyLong-Sharpa-v1", horizon:2400, observation:177, action:58, embodiment:"Bimanual Sharpa",
     summary:"Lay a panel flat, slide a rail into its groove, and fasten it by turning a wing screw by hand.",
     skills:["Grasp / place","Rail insertion","Hand fastening"],
     stages:[
-      ["Lay panel flat","SharpaAngledMobilePanelLayFlatLeft-v1","Left","29","600","Place the panel groove-up, inside the target footprint, released and stable for five steps."],
-      ["Insert rail","SharpaAngledMobileRailInsert-v1","Right","29","700","Seat the rail within 2 mm depth, 4 mm lateral and 8 mm wall tolerances; hold for five steps."],
-      ["Fasten wing screw","SharpaAngledMobileScrewFasten-v1","Right","29","900","Turn the wing screw clockwise to at least 87.1°; no screwdriver is used."]
+      ["Lay panel flat","FurnitureAssemblyLayFlatPanel-Sharpa-v1","Left","29","600","Place the panel groove-up, inside the target footprint, released and stable for five steps."],
+      ["Insert rail","FurnitureAssemblyInsertRail-Sharpa-v1","Right","29","700","Seat the rail within 2 mm depth, 4 mm lateral and 8 mm wall tolerances; hold for five steps."],
+      ["Fasten wing screw","FurnitureAssemblyFastenScrew-Sharpa-v1","Right","29","600","Turn the wing screw clockwise to at least 87.1°; no screwdriver is used."]
     ]
   },
   {
     slug:"pipette-transfer", title:"Pipette Transfer", eyebrow:"Laboratory · 2 stages", cover:19,
-    longEnv:"DualSharpaPipetteTransfer-v1", horizon:1600, observation:148, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"PipetteTransferLong-Sharpa-v1", horizon:1600, observation:148, action:58, embodiment:"Bimanual Sharpa",
     summary:"Aspirate from a sample cup, return the pipette, then dispense into a target well and return it again.",
     skills:["Tool grasping","Aspirate","Precision dispense"],
     stages:[
-      ["Aspirate liquid","SharpaAngledMobilePipetteAspirate-v1","Right","29","800","Prime the plunger, dip the tip, release the plunger, then return and release the pipette."],
-      ["Dispense liquid","SharpaAngledMobilePipetteDispense-v1","Left","29","1100","Insert the tip within 12 mm of the tube axis, depress the plunger, then return and release the pipette."]
+      ["Aspirate liquid","PipetteTransferAspirateLiquid-Sharpa-v1","Right","29","800","Prime the plunger, dip the tip, release the plunger, then return and release the pipette."],
+      ["Dispense liquid","PipetteTransferDispenseLiquid-Sharpa-v1","Left","29","1100","Insert the tip within 12 mm of the tube axis, depress the plunger, then return and release the pipette."]
     ]
   },
   {
     slug:"juice-preparation", title:"Juice Preparation", eyebrow:"Household · 5 stages", cover:21,
-    longEnv:"DualSharpaPrepareJuice-v1", horizon:1800, observation:139, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"JuicePreparationLong-Sharpa-v1", horizon:1800, observation:139, action:58, embodiment:"Bimanual Sharpa",
     summary:"Open a refrigerator, move an apple into a blender, close the door, place the lid, and press the power button.",
     skills:["Open / close","Grasp / place","Lid seating","Press"],
     stages:[
-      ["Open refrigerator","SharpaOpenFridge-v1","Left","29","650","Open the door to at least 75° at low angular speed and hold for six steps."],
-      ["Move apple","SharpaTakeAppleToBlender-v1","Right","29","700","Lift the apple out of the refrigerator and settle it inside the blender for 12 steps."],
-      ["Close refrigerator","SharpaCloseFridge-v1","Left","29","650","Close the door to within 1° at low angular speed and hold for six steps."],
-      ["Place blender lid","SharpaMobilePlaceBlenderLid-v1","Right","29","400","Lift and seat the lid within 5 mm xy, 8 mm z and 15° tilt for 15 steps."],
-      ["Press button","SharpaMobilePressBlenderButton-v1","Right","29","400","Depress the 2 mm power button by at least 80% for four steps."]
+      ["Open refrigerator","JuicePreparationOpenFridge-Sharpa-v1","Left","29","650","Open the door to at least 75° at low angular speed and hold for six steps."],
+      ["Move apple","JuicePreparationAppleToBlender-Sharpa-v1","Right","29","700","Lift the apple out of the refrigerator and settle it inside the blender for 12 steps."],
+      ["Close refrigerator","JuicePreparationCloseFridge-Sharpa-v1","Left","29","650","Close the door to within 1° at low angular speed and hold for six steps."],
+      ["Place blender lid","JuicePreparationPlaceLid-Sharpa-v1","Right","29","400","Lift and seat the lid within 5 mm xy, 8 mm z and 15° tilt for 15 steps."],
+      ["Press button","JuicePreparationPressButton-Sharpa-v1","Right","29","400","Depress the 2 mm power button by at least 80% for four steps."]
     ]
   },
   {
     slug:"package-opening", title:"Package Opening", eyebrow:"Household · 2 stages", cover:26,
-    longEnv:"SharpaPackageOpeningStandalone-v1", horizon:800, observation:134, action:58, embodiment:"Bimanual Sharpa",
+    longEnv:"PackageOpeningLong-Sharpa-v1", horizon:800, observation:134, action:58, embodiment:"Bimanual Sharpa",
     summary:"Open both package flaps with two hands, then extract the apple and place it stably on the plate.",
     skills:["Bimanual opening","Grasp / extract","Stable placement"],
     stages:[
-      ["Open package","SharpaPackageOpeningOpenPackage-v1","Bimanual","58","500","Rotate both lid panels more than 90° from their closed poses."],
-      ["Place apple","SharpaPackageOpeningExtractAndPlaceApple-v1","Right","29","700","Lift the apple clear of the box and settle it on the plate, released, for 40 steps."]
+      ["Open package","PackageOpeningOpenPackage-Sharpa-v1","Bimanual","58","500","Rotate both lid panels more than 90° from their closed poses."],
+      ["Place apple","PackageOpeningExtractApple-Sharpa-v1","Right","29","700","Lift the apple clear of the box and settle it on the plate, released, for 40 steps."]
     ]
   },
   {
     slug:"table-cleaning", title:"Table Cleaning", eyebrow:"Household · 2 stages", cover:28,
-    longEnv:"TableClean-v1", horizon:1200, observation:91, action:29, embodiment:"Right Sharpa",
+    longEnv:"TableCleaningLong-Sharpa-v1", horizon:1200, observation:91, action:29, embodiment:"Right Sharpa",
     summary:"Pick three debris blocks into a dustpan, then tip all three into a trash bin.",
     skills:["Multi-object grasping","Tool use","Dump"],
     stages:[
-      ["Collect debris","TableCleanPickDebris-v1","Right","29","900","Place all three blocks inside the dustpan, release them, and hold stable for eight steps."],
-      ["Dump dustpan","TableCleanDumpDustpan-v1","Right","29","600","Move all three blocks into the bin-bottom region and hold for ten steps."]
+      ["Collect debris","TableCleaningPickDebris-Sharpa-v1","Right","29","900","Place all three blocks inside the dustpan, release them, and hold stable for eight steps."],
+      ["Dump dustpan","TableCleaningDumpDustpan-Sharpa-v1","Right","29","600","Move all three blocks into the bin-bottom region and hold for ten steps."]
     ]
   }
 ];
@@ -325,7 +325,7 @@ ${benchmarkScope(tasks,paper.protocol)}
 </section>`;
 
 function tasksIndex() {
-  return `<section class="page-hero page-hero--tasks"><div><span>Simulation benchmark</span><h1>Task catalog</h1><p>10 long-horizon tasks and 30 stage-level environments, all verified against the current SoftHandGrasping codebase.</p></div><div class="page-hero__stats"><b>10</b><span>sequences</span><b>30</b><span>stages</span></div></section>
+  return `<section class="page-hero page-hero--tasks"><div><span>Simulation benchmark</span><h1>Task catalog</h1><p>10 long-horizon tasks and 30 stage-level environments, all verified against the current DexArena codebase.</p></div><div class="page-hero__stats"><b>10</b><span>sequences</span><b>30</b><span>stages</span></div></section>
   <section class="task-index section"><div class="task-tools"><div class="filter-pills"><button class="active" data-task-filter="all">All</button><button data-task-filter="household">Household</button><button data-task-filter="industrial">Industrial</button><button data-task-filter="laboratory">Laboratory</button><button data-task-filter="office">Office</button></div><label class="task-search"><span>Search</span><input type="search" placeholder="Task, skill, environment…" data-task-search></label></div>
   <div class="task-index-grid" data-task-index>${tasks.map(taskCard).join("")}</div></section>`;
 }
